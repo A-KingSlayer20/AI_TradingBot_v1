@@ -1,0 +1,8 @@
+# in .gitignore
+trading/
+#Other important file
+.env
+#Req folder
+Requirements/
+__pycache__/
+logs/
